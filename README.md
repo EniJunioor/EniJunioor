@@ -22,7 +22,7 @@
 
 ## 👨‍💻 Sobre mim
 
-Desenvolvedor **Full Stack** focado em produtos que rodam em produção de verdade — com usuários, transações financeiras e picos de acesso.
+Desenvolvedor **Full Stack** focado em produtos que rodam em produção de verdade com usuários, transações financeiras e picos de acesso.
 Hoje construo a **[OTicket](https://github.com/EniJunioor)**, uma plataforma de **venda de ingressos e gestão de eventos** e competições esportivas, atuando do backend ao app mobile.
 
 ```ts
